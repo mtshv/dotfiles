@@ -37,6 +37,7 @@ cask 'android-studio'
 cask 'antigravity-cli'      # Antigravity CLI agent
 cask 'claude'               # AI assistant
 cask 'claude-code@latest'   # Claude Code CLI
+cask 'cleanshot'            # Screenshots and screen recording
 cask 'cork'                 # GUI companion app for Homebrew
 cask 'daisydisk'
 cask 'discord'
@@ -72,7 +73,6 @@ cask 'zulu@17'              # Java 17 for React Native Android Dev
 # 5. MAC APP STORE
 # ==============================================================================
 mas 'Amphetamine',    id: 937984704
-mas 'Monosnap',       id: 540348655
 mas 'Pixelmator Pro', id: 1289583905
 mas 'Remote Mouse',   id: 403195710
 mas 'Things',         id: 904280696
