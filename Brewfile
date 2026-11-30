@@ -61,6 +61,7 @@ cask 'steam'
 cask 'sublime-text'
 cask 'telegram'
 cask 'the-unarchiver'
+cask 'tiny-shield'          # App firewall and network monitor
 cask 'transmission'
 cask 'transmit'
 cask 'visual-studio-code'
