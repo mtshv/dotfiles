@@ -59,6 +59,7 @@ cask 'slack'
 cask 'spotify'
 cask 'steam'
 cask 'sublime-text'
+cask 'tcp-viewer'           # TCP/UDP packet analyzer
 cask 'telegram'
 cask 'the-unarchiver'
 cask 'tiny-shield'          # App firewall and network monitor
