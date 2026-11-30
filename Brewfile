@@ -40,6 +40,7 @@ cask 'claude-code@latest'   # Claude Code CLI
 cask 'cleanshot'            # Screenshots and screen recording
 cask 'cork'                 # GUI companion app for Homebrew
 cask 'daisydisk'
+cask 'devutils'             # Offline developer toolbox
 cask 'discord'
 cask 'fantastical'
 cask 'figma'
