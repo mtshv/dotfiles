@@ -1,60 +1,58 @@
-# mtshv's Dotfiles
+# mtshv's dotfiles
 
-My personal dotfiles for setting up and maintaining my Mac. Heavily customized for a modern development workflow with Node.js, React Native, and AI assistance.
+My Mac setup: apps, shell and macOS settings, ready to rebuild a new Mac with one script.
 
-Based on the excellent [dotfiles by Dries Vints](https://github.com/driesvints/dotfiles).
+Based on [Dries Vints's dotfiles](https://github.com/driesvints/dotfiles).
 
-## A Fresh macOS Setup
+## What's inside
 
-These instructions are for setting up a new Mac device. 
+| File | What it does |
+|---|---|
+| `fresh.sh` | Sets up a new Mac: Homebrew, Oh My Zsh, apps, Node, links, macOS settings |
+| `Brewfile` | Apps and command-line tools, installed with `brew bundle` |
+| `.zshrc`, `aliases.zsh` | Zsh with Oh My Zsh |
+| `.p10k.zsh` | Powerlevel10k prompt |
+| `.macos` | macOS settings (Dock, Finder, keyboard, languages) |
+| `ssh/config` | SSH through the 1Password agent |
+| `.gitignore_global` | Files git ignores in every repo |
 
-### Backup your data
+## Set up a new Mac
 
-If you're migrating from an existing Mac, you should first make sure to backup all of your existing data.
+### Before you start
 
-- Did you commit and push any changes/branches to your git repositories?
-- Did you save all important documents from non-iCloud directories?
-- Did you save all of your work from apps which aren't synced through iCloud?
+- Update macOS.
+- Sign in to the App Store, so `brew bundle` can install App Store apps.
 
-### Setting up your Mac
+### Install
 
-1. Update macOS to the latest version.
-2. Setup an SSH key (if you don't already sync them via 1Password):
-   ```zsh
-   ./ssh.sh "<your-email-address>"
+1. Clone this repo over HTTPS (no SSH keys yet). If macOS asks to install the Command Line Tools, accept and run the command again.
+
+   ```sh
+   git clone https://github.com/mtshv/dotfiles.git ~/.dotfiles
    ```
-   Add the generated key to your GitHub account.
 
-3. Clone this repo to `~/.dotfiles`:
-    ```zsh
-    git clone --recursive git@github.com:mtshv/dotfiles.git ~/.dotfiles
-    ```
+2. Run the setup script. It asks for your password once.
 
-4. Open the App Store and sign in, so `brew bundle` can install App Store apps.
+   ```sh
+   ~/.dotfiles/fresh.sh
+   ```
 
-5. Run the installation script:
-    ```zsh
-    ~/.dotfiles/fresh.sh
-    ```
-
-6. Restart your computer to finalize the process.
+3. Restart the Mac.
 
 ### After running fresh.sh
 
-Settings that can't be scripted:
+These can't be scripted:
 
-- [ ] Safari → Settings → Advanced → turn on "Show features for web developers" (Develop menu)
-- [ ] Alfred → Settings → General → set the hotkey to Option+Space
+- [ ] **1Password**: sign in, then turn on Settings → Developer → Use the SSH agent. Switch this repo to SSH:
+  ```sh
+  git -C ~/.dotfiles remote set-url origin git@github.com:mtshv/dotfiles.git
+  ```
+- [ ] **Xcode**: open it once and accept the prompts, then choose it under Settings → Locations → Command Line Tools.
+- [ ] **Safari**: Settings → Advanced → turn on "Show features for web developers" (Develop menu).
+- [ ] **Alfred**: Settings → General → set the hotkey to Option+Space.
 
-Your Mac is now ready to use!
+## Day to day
 
-## Local Configuration
-
-For machine-specific configurations or secrets (like API keys), create a `~/.zshrc.local` file in your home directory. This file is ignored by Git and is securely loaded at the end of your Zsh session.
-
-## Architecture
-
-- **Package Management:** Homebrew (via `Brewfile`)
-- **Shell:** Zsh + Oh My Zsh + Powerlevel10k
-- **Node Management:** Fast Node Manager (`fnm`)
-- **Plugin Management:** Git Submodules
+- **Add an app:** add it to `Brewfile`, then run `brew bundle --file ~/.dotfiles/Brewfile`.
+- **Change a macOS setting:** add it to `.macos` and run `bash ~/.dotfiles/.macos`. Re-running is safe, but it clears the Dock.
+- **Secrets and machine-only settings:** put them in `~/.zshrc.local`. It's loaded last and never committed.
