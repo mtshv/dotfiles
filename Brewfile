@@ -72,6 +72,7 @@ cask 'zulu@17'              # Java 17 for React Native Android Dev
 # 5. MAC APP STORE
 # ==============================================================================
 mas 'Amphetamine',    id: 937984704
+mas 'PhotoSort',      id: 6739038077
 mas 'Pixelmator Pro', id: 1289583905
 mas 'Remote Mouse',   id: 403195710
 mas 'Things',         id: 904280696
