@@ -123,7 +123,7 @@ fi
 # DISABLE_UNTRACKED_FILES_DIRTY="true"     # Speed up large repos
 
 # pnpm
-export PNPM_HOME="/Users/mtshv/Library/pnpm"
+export PNPM_HOME="$HOME/Library/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
