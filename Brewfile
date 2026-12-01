@@ -43,7 +43,6 @@ cask 'daisydisk'
 cask 'devutils'             # Offline developer toolbox
 cask 'discord'
 cask 'fantastical'
-cask 'figma'
 cask 'firefox'
 cask 'forklift'             # Dual-pane file manager and remote file client
 cask 'ghostty'              # Terminal emulator
