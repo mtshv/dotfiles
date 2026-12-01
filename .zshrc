@@ -40,7 +40,6 @@ setopt HIST_IGNORE_DUPS           # Do not record immediately repeated commands
 setopt HIST_IGNORE_ALL_DUPS       # Remove older duplicate entries
 setopt HIST_FIND_NO_DUPS          # Do not show dupes during history search
 setopt SHARE_HISTORY              # Share history between sessions
-setopt INC_APPEND_HISTORY_TIME    # Append commands with timestamp as they are entered
 
 # Usability options
 setopt AUTO_CD                    # `cd` by just typing directory
