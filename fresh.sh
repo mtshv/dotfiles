@@ -60,5 +60,5 @@ fnm install --lts
 # Create a projects directory
 mkdir -p "$HOME/dev"
 
-# Set macOS preferences - we will run this last because this will reload the shell
+# Set macOS preferences last; Dock and Finder restart when it finishes
 source ./.macos
