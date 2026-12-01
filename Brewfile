@@ -30,6 +30,7 @@ brew 'yarn'          # JS package manager
 # 3. APPLICATIONS (CASKS)
 # ==============================================================================
 cask '1password'
+cask '1password-cli'        # 'op' command for 1Password
 cask 'alfred'
 cask 'android-studio'
 cask 'antigravity-cli'      # Antigravity CLI agent
