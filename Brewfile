@@ -9,7 +9,6 @@ brew 'fd'            # Simple, fast alternative to 'find'
 brew 'fzf'           # Command-line fuzzy finder
 brew 'gh'            # GitHub CLI
 brew 'git'           # Distributed version control system
-brew 'jq'            # Lightweight and flexible command-line JSON processor
 brew 'mas'           # Mac App Store manager
 brew 'micro'         # User-friendly terminal text editor
 brew 'ripgrep'       # Better grep (faster, smarter)
