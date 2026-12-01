@@ -3,6 +3,7 @@
 # ==============================================================================
 brew 'bat'           # Enhanced cat with syntax highlighting
 brew 'eza'           # Modern ls replacement with colors and icons
+brew 'exiftool'      # Read and write photo/video metadata
 brew 'fd'            # Simple, fast alternative to 'find'
 brew 'fzf'           # Command-line fuzzy finder
 brew 'gh'            # GitHub CLI
