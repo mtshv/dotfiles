@@ -13,6 +13,7 @@ brew 'mas'           # Mac App Store manager
 brew 'ripgrep'       # Better grep (faster, smarter)
 brew 'tlrc'          # Rust client for tldr (simplified man pages)
 brew 'whisper-cpp'   # Local speech-to-text
+brew 'yt-dlp'        # Audio/video downloader
 brew 'zoxide'        # Smarter cd command that learns your habits
 
 # ==============================================================================
