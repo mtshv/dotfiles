@@ -22,7 +22,6 @@ brew 'zoxide'        # Smarter cd command that learns your habits
 brew 'cocoapods'     # iOS/macOS dependency manager
 brew 'fnm'           # Node.js version manager
 brew 'imagemagick'   # Image processing
-brew 'pnpm'          # Fast, disk space efficient package manager
 brew 'powerlevel10k' # Prompt for Zsh
 brew 'watchman'      # File watching for React Native
 brew 'yarn'          # JS package manager
