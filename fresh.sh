@@ -1,5 +1,8 @@
 #!/bin/sh
 
+# Go to the folder this script lives in, so ./Brewfile etc. are found
+cd "$(dirname "$0")"
+
 echo "Setting up your Mac..."
 
 # Check if Xcode Command Line Tools are installed
