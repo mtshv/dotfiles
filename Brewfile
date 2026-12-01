@@ -48,7 +48,6 @@ cask 'firefox'
 cask 'forklift'             # Dual-pane file manager and remote file client
 cask 'ghostty'              # Terminal emulator
 cask 'google-chrome'
-cask 'google-gemini'        # Google Gemini Desktop App
 cask 'imageoptim'
 cask 'thaw'                 # Menu bar manager
 cask 'pearcleaner'          # Open-source Mac app uninstaller
