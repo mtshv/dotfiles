@@ -8,7 +8,6 @@ brew 'fzf'           # Command-line fuzzy finder
 brew 'gh'            # GitHub CLI
 brew 'git'           # Distributed version control system
 brew 'mas'           # Mac App Store manager
-brew 'micro'         # User-friendly terminal text editor
 brew 'ripgrep'       # Better grep (faster, smarter)
 brew 'tlrc'          # Rust client for tldr (simplified man pages)
 brew 'tokei'         # Code statistics (count lines, analyze languages)
