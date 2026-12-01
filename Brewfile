@@ -10,7 +10,6 @@ brew 'git'           # Distributed version control system
 brew 'mas'           # Mac App Store manager
 brew 'ripgrep'       # Better grep (faster, smarter)
 brew 'tlrc'          # Rust client for tldr (simplified man pages)
-brew 'tokei'         # Code statistics (count lines, analyze languages)
 brew 'zoxide'        # Smarter cd command that learns your habits
 
 # ==============================================================================
