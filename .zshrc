@@ -1,5 +1,5 @@
 # ==============================================================================
-# 1. INSTANT PROMPT (CRITICAL: MUST BE AT THE VERY TOP)
+# INSTANT PROMPT (must stay at the very top)
 # ==============================================================================
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
@@ -7,7 +7,7 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 # ==============================================================================
-# 2. ENVIRONMENT VARIABLES
+# ENVIRONMENT VARIABLES
 # ==============================================================================
 
 # React Native Android: Azul Zulu JDK 17
@@ -21,11 +21,11 @@ export PATH="$PATH:$ANDROID_HOME/platform-tools"
 # Path to your dotfiles
 export DOTFILES="$HOME/.dotfiles"
 
-# Locale (Modern: LANG + LC_CTYPE, not LC_ALL)
+# Locale (LANG sets every LC_* category)
 export LANG="en_US.UTF-8"
 
 # ==============================================================================
-# 3. HISTORY & ZSH OPTIONS
+# HISTORY & ZSH OPTIONS
 # ==============================================================================
 
 # History file and size
@@ -45,7 +45,7 @@ setopt INTERACTIVE_COMMENTS       # Allow comments in interactive commands
 setopt NO_BEEP                    # No bell
 
 # ==============================================================================
-# 4. OH MY ZSH CONFIGURATION
+# OH MY ZSH CONFIGURATION
 # ==============================================================================
 
 # Path to your Oh My Zsh installation
@@ -78,7 +78,7 @@ zstyle ':omz:update' mode auto
 source "$ZSH/oh-my-zsh.sh"
 
 # ==============================================================================
-# 5. NODE.JS VIA FNM (Fast Node Manager)
+# NODE.JS VIA FNM (Fast Node Manager)
 # ==============================================================================
 
 # Auto-switch Node versions based on .node-version or .nvmrc
@@ -88,7 +88,7 @@ if command -v fnm >/dev/null 2>&1; then
 fi
 
 # ==============================================================================
-# 6. POWERLEVEL10K THEME
+# POWERLEVEL10K THEME
 # ==============================================================================
 
 # Load Powerlevel10k from Homebrew if installed
@@ -101,6 +101,11 @@ fi
 # Load your personal P10k config
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
+# ==============================================================================
+# PNPM
+# ==============================================================================
+
+# Added by the pnpm installer; it looks for the "# pnpm" markers to update it
 # pnpm
 export PNPM_HOME="$HOME/Library/pnpm"
 case ":$PATH:" in
@@ -110,7 +115,7 @@ esac
 # pnpm end
 
 # ==============================================================================
-# 10. LOCAL/PRIVATE OVERRIDES
+# LOCAL/PRIVATE OVERRIDES
 # ==============================================================================
 # Load machine-specific or sensitive overrides (API keys, work paths, etc.)
 # This file is gitignored.
