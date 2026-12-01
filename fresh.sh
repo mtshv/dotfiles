@@ -35,6 +35,13 @@ if [ -f "$HOME/.zshrc" ] && [ ! -L "$HOME/.zshrc" ]; then
 fi
 ln -sf "$HOME/.dotfiles/.zshrc" "$HOME/.zshrc"
 
+# Same for the SSH config
+mkdir -p "$HOME/.ssh"
+if [ -f "$HOME/.ssh/config" ] && [ ! -L "$HOME/.ssh/config" ]; then
+  mv "$HOME/.ssh/config" "$HOME/.ssh/config.backup"
+fi
+ln -sf "$HOME/.dotfiles/ssh/config" "$HOME/.ssh/config"
+
 # Update Homebrew recipes
 brew update
 
