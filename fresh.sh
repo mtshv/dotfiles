@@ -46,7 +46,7 @@ echo "Updating Git submodules..."
 git submodule update --init --recursive
 
 # Create a projects directory
-mkdir $HOME/dev
+mkdir -p "$HOME/dev"
 
 ## Clone Github repositories
 #./clone.sh
