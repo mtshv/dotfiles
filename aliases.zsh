@@ -1,61 +1,17 @@
-# Shortcuts
-alias reloadshell="omz reload"
-alias reloaddns="dscacheutil -flushcache && sudo killall -HUP mDNSResponder"
-alias ll="/opt/homebrew/opt/coreutils/libexec/gnubin/ls -AhlFo --color --group-directories-first"
-alias phpstorm='open -a /Applications/PhpStorm.app "`pwd`"'
-alias shrug="echo '¯\_(ツ)_/¯' | pbcopy"
-alias compile="commit 'compile'"
-alias timestamp="date +%s"
-alias version="commit 'version'"
+# Listing (eza instead of ls)
+alias ls='eza'
+alias ll='eza -la --git --icons --group-directories-first'
+alias lt='eza --tree --level=2 --icons'
 
-# Directories
-alias dotfiles="cd $DOTFILES"
-alias library="cd $HOME/Library"
-alias projects="cd $HOME/Code"
-alias sites="cd $HOME/Herd"
+# Shell
+alias reload='exec zsh'
+alias path='echo $PATH | tr ":" "\n"'
+alias flushdns='sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder'
+alias brewup='brew update && brew upgrade && brew cleanup'
 
-# ==============================================================================
-# REFERENCE: PHP & LARAVEL (Inactive)
-# ==============================================================================
-# Keep these for reference if PHP development is needed in the future
-# alias a="herd php artisan"
-# alias fresh="herd php artisan migrate:fresh --seed"
-# alias tinker="herd php artisan tinker"
-# alias seed="herd php artisan db:seed"
-# alias serve="herd php artisan serve"
-# alias cfresh="rm -rf vendor/ composer.lock && composer i"
-# alias composer="herd composer"
-# alias php="herd php"
+# Folders
+alias dotfiles='cd $DOTFILES'
+alias dev='cd $HOME/dev'
 
-# JS
-alias nfresh="rm -rf node_modules/ package-lock.json && npm install"
-alias watch="npm run dev"
-
-# Claude Code
-# `claude` = work account (~/.claude), `claude-personal` = personal account
+# Claude Code: `claude` = work, `claude-personal` = personal
 alias claude-personal='CLAUDE_CONFIG_DIR=$HOME/.claude-personal claude'
-
-# Docker
-alias docker-composer="docker-compose"
-
-# SQL Server
-alias mssql="docker run -e ACCEPT_EULA=Y -e SA_PASSWORD=LaravelWow1986! -p 1433:1433 mcr.microsoft.com/mssql/server:2017-latest"
-
-# Git
-alias gs="git status"
-alias gb="git branch"
-alias gc="git checkout"
-alias gl="git log --oneline --decorate --color"
-alias amend="git add . && git commit --amend --no-edit"
-alias commit="git add . && git commit -m"
-alias diff="git diff"
-alias force="git push --force-with-lease"
-alias nuke="git clean -df && git reset --hard"
-alias pop="git stash pop"
-alias prune="git fetch --prune"
-alias pull="git pull"
-alias push="git push"
-alias resolve="git add . && git commit --no-edit"
-alias stash="git stash -u"
-alias unstage="git restore --staged ."
-alias wip="commit wip"
