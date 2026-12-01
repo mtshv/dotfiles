@@ -72,6 +72,9 @@ plugins=(
   zsh-syntax-highlighting
 )
 
+# More Oh My Zsh options (set them above this line):
+# ~/.oh-my-zsh/templates/zshrc.zsh-template
+
 # Load Oh My Zsh
 source "$ZSH/oh-my-zsh.sh"
 
@@ -98,22 +101,6 @@ fi
 
 # Load your personal P10k config
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
-# ==============================================================================
-# 8. REFERENCE: OH MY ZSH OPTIONS (Inactive)
-# ==============================================================================
-# Keep these for reference when exploring Oh My Zsh features
-
-# CASE_SENSITIVE="true"                    # Case-sensitive completion
-# HYPHEN_INSENSITIVE="true"                # Hyphen-insensitive completion
-# DISABLE_AUTO_UPDATE="true"               # Disable auto-updates
-# zstyle ':omz:update' frequency 13        # Update frequency (days)
-# DISABLE_MAGIC_FUNCTIONS="true"           # Fix paste issues
-# DISABLE_LS_COLORS="true"                 # Disable ls colors
-# DISABLE_AUTO_TITLE="true"                # Disable auto-setting terminal title
-# ENABLE_CORRECTION="true"                 # Command auto-correction
-# COMPLETION_WAITING_DOTS="true"           # Display dots while waiting
-# DISABLE_UNTRACKED_FILES_DIRTY="true"     # Speed up large repos
 
 # pnpm
 export PNPM_HOME="$HOME/Library/pnpm"
