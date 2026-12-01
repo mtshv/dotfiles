@@ -2,7 +2,6 @@
 # 1. BINARIES & CLI TOOLS
 # ==============================================================================
 brew 'bat'           # Enhanced cat with syntax highlighting
-brew 'btop'          # Resource monitor with CPU, memory, disk usage
 brew 'duf'           # Better disk usage analyzer
 brew 'eza'           # Modern ls replacement with colors and icons
 brew 'fd'            # Simple, fast alternative to 'find'
