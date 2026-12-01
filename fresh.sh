@@ -57,10 +57,6 @@ brew bundle --file ./Brewfile
 # Install Node (LTS) through fnm; the first install becomes the default
 fnm install --lts
 
-# Update Git submodules (for Zsh plugins)
-echo "Updating Git submodules..."
-git submodule update --init --recursive
-
 # Create a projects directory
 mkdir -p "$HOME/dev"
 
