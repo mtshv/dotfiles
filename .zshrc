@@ -30,9 +30,9 @@ export LC_CTYPE="en_US.UTF-8"
 # ==============================================================================
 
 # History file and size
-export HISTFILE="$HOME/.zsh_history"
-export HISTSIZE=50000
-export SAVEHIST=20000
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=50000
+SAVEHIST=20000
 HIST_STAMPS="dd.mm.yyyy"
 
 # History behavior
