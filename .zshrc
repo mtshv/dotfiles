@@ -122,12 +122,6 @@ fi
 # COMPLETION_WAITING_DOTS="true"           # Display dots while waiting
 # DISABLE_UNTRACKED_FILES_DIRTY="true"     # Speed up large repos
 
-# ==============================================================================
-# 9. ANDROID STUDIO NODE.JS FIX (DO NOT ADD TO .zshrc)
-# ==============================================================================
-# ⚠️ If Android Studio can't find Node, run this ONCE manually in terminal:
-# sudo ln -s "$(which node)" /usr/local/bin/node
-
 # pnpm
 export PNPM_HOME="/Users/mtshv/Library/pnpm"
 case ":$PATH:" in
