@@ -59,7 +59,8 @@ export ZSH="$HOME/.oh-my-zsh"
 # This prevents OMZ from loading a theme that gets immediately overwritten
 ZSH_THEME=""
 
-# Use your dotfiles repo as the custom OMZ directory
+# Oh My Zsh's custom folder. From here it loads every *.zsh file
+# (aliases.zsh) and any plugin with its own folder in plugins/.
 export ZSH_CUSTOM="$DOTFILES"
 
 # Plugins (order matters: syntax-highlighting should be last)
