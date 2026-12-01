@@ -50,7 +50,6 @@ cask 'ghostty'              # Terminal emulator
 cask 'google-chrome'
 cask 'google-gemini'        # Google Gemini Desktop App
 cask 'imageoptim'
-cask 'iterm2'
 cask 'thaw'                 # Menu bar manager
 cask 'pearcleaner'          # Open-source Mac app uninstaller
 cask 'postman'
@@ -65,8 +64,6 @@ cask 'telegram'
 cask 'the-unarchiver'
 cask 'tiny-shield'          # App firewall and network monitor
 cask 'transmission'
-cask 'transmit'
-cask 'visual-studio-code'
 cask 'vlc'
 cask 'webstorm'
 cask 'whatsapp'
