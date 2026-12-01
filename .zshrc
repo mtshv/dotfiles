@@ -36,7 +36,6 @@ export SAVEHIST=20000
 HIST_STAMPS="dd.mm.yyyy"
 
 # History behavior
-setopt HIST_IGNORE_DUPS           # Do not record immediately repeated commands
 setopt HIST_IGNORE_ALL_DUPS       # Remove older duplicate entries
 setopt HIST_FIND_NO_DUPS          # Do not show dupes during history search
 setopt SHARE_HISTORY              # Share history between sessions
