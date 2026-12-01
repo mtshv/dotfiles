@@ -30,12 +30,21 @@ If you're migrating from an existing Mac, you should first make sure to backup a
     git clone --recursive git@github.com:mtshv/dotfiles.git ~/.dotfiles
     ```
 
-4. Run the installation script:
+4. Open the App Store and sign in, so `brew bundle` can install App Store apps.
+
+5. Run the installation script:
     ```zsh
     ~/.dotfiles/fresh.sh
     ```
 
-5. Restart your computer to finalize the process.
+6. Restart your computer to finalize the process.
+
+### After running fresh.sh
+
+Settings that can't be scripted:
+
+- [ ] Safari → Settings → Advanced → turn on "Show features for web developers" (Develop menu)
+- [ ] Alfred → Settings → General → set the hotkey to Option+Space
 
 Your Mac is now ready to use!
 
