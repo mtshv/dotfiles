@@ -60,8 +60,5 @@ fnm install --lts
 # Create a projects directory
 mkdir -p "$HOME/dev"
 
-## Clone Github repositories
-#./clone.sh
-
 # Set macOS preferences - we will run this last because this will reload the shell
 source ./.macos
