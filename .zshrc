@@ -99,14 +99,6 @@ fi
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # ==============================================================================
-# 7. USER ALIASES & CUSTOMIZATIONS
-# ==============================================================================
-
-# Add your personal aliases here
-# alias zshconfig="nvim ~/.zshrc"
-# alias dotfiles="cd $DOTFILES"
-
-# ==============================================================================
 # 8. REFERENCE: OH MY ZSH OPTIONS (Inactive)
 # ==============================================================================
 # Keep these for reference when exploring Oh My Zsh features
