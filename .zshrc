@@ -72,6 +72,9 @@ plugins=(
   zsh-syntax-highlighting
 )
 
+# Update Oh My Zsh in the background instead of asking every 2 weeks
+zstyle ':omz:update' mode auto
+
 # More Oh My Zsh options (set them above this line):
 # ~/.oh-my-zsh/templates/zshrc.zsh-template
 
