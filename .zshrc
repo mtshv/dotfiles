@@ -65,7 +65,7 @@ export ZSH_CUSTOM="$DOTFILES"
 # Plugins (order matters: syntax-highlighting should be last)
 plugins=(
   git
-  fzf
+  fzf                     # trying out (Dec 2026); remove if I don't use Ctrl+R / Ctrl+T
   zoxide                  # trying out (Dec 2026); remove if I don't use `z`
   zsh-autosuggestions
   zsh-syntax-highlighting
