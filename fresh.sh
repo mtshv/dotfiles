@@ -35,6 +35,12 @@ if [ -f "$HOME/.zshrc" ] && [ ! -L "$HOME/.zshrc" ]; then
 fi
 ln -sf "$HOME/.dotfiles/.zshrc" "$HOME/.zshrc"
 
+# Same for the Powerlevel10k prompt config
+if [ -f "$HOME/.p10k.zsh" ] && [ ! -L "$HOME/.p10k.zsh" ]; then
+  mv "$HOME/.p10k.zsh" "$HOME/.p10k.zsh.backup"
+fi
+ln -sf "$HOME/.dotfiles/.p10k.zsh" "$HOME/.p10k.zsh"
+
 # Same for the SSH config
 mkdir -p "$HOME/.ssh"
 if [ -f "$HOME/.ssh/config" ] && [ ! -L "$HOME/.ssh/config" ]; then
