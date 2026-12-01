@@ -2,7 +2,6 @@
 # 1. BINARIES & CLI TOOLS
 # ==============================================================================
 brew 'bat'           # Enhanced cat with syntax highlighting
-brew 'duf'           # Better disk usage analyzer
 brew 'eza'           # Modern ls replacement with colors and icons
 brew 'fd'            # Simple, fast alternative to 'find'
 brew 'fzf'           # Command-line fuzzy finder
