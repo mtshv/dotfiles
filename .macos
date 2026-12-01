@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
 # macOS settings. Based on https://mths.be/macos, cut down to what I use.
+# Better-maintained sources for other settings:
+#   https://github.com/yannbertrand/macos-defaults
+#   https://github.com/sapegin/dotfiles/blob/master/bin/macos-defaults
 
 # Close System Settings so it doesn't override the changes below
 osascript -e 'tell application "System Settings" to quit'
