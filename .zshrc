@@ -43,7 +43,6 @@ setopt SHARE_HISTORY              # Share history between sessions
 # Usability options
 setopt AUTO_CD                    # `cd` by just typing directory
 setopt INTERACTIVE_COMMENTS       # Allow comments in interactive commands
-setopt EXTENDED_GLOB              # Powerful globbing
 setopt NO_BEEP                    # No bell
 
 # ==============================================================================
