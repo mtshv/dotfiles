@@ -23,7 +23,6 @@ export DOTFILES="$HOME/.dotfiles"
 
 # Locale (Modern: LANG + LC_CTYPE, not LC_ALL)
 export LANG="en_US.UTF-8"
-export LC_CTYPE="en_US.UTF-8"
 
 # ==============================================================================
 # 3. HISTORY & ZSH OPTIONS
