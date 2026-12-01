@@ -57,7 +57,7 @@ ZSH_THEME=""
 
 # Oh My Zsh's custom folder. From here it loads every *.zsh file
 # (aliases.zsh) and any plugin with its own folder in plugins/.
-export ZSH_CUSTOM="$DOTFILES"
+ZSH_CUSTOM="$DOTFILES"
 
 # Plugins (order matters: syntax-highlighting should be last)
 plugins=(
