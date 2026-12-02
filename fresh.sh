@@ -48,6 +48,12 @@ if [ -f "$HOME/.ssh/config" ] && [ ! -L "$HOME/.ssh/config" ]; then
 fi
 ln -sf "$HOME/.dotfiles/ssh/config" "$HOME/.ssh/config"
 
+# Same for the git config
+if [ -f "$HOME/.gitconfig" ] && [ ! -L "$HOME/.gitconfig" ]; then
+  mv "$HOME/.gitconfig" "$HOME/.gitconfig.backup"
+fi
+ln -sf "$HOME/.dotfiles/git/config" "$HOME/.gitconfig"
+
 # Update Homebrew recipes
 brew update
 

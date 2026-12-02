@@ -1,0 +1,12 @@
+[user]
+	name = mtshv
+	email = i.mityushev@gmail.com
+[core]
+	excludesfile = ~/.dotfiles/.gitignore_global
+	editor = subl -w
+[init]
+	defaultBranch = main
+[pull]
+	ff = only
+[push]
+	autoSetupRemote = true
