@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 
 # macOS settings. Based on https://mths.be/macos, cut down to what I use.
+# Settings I want carried to a new Mac, one section per area or app;
+# no window positions or licence state.
 # Better-maintained sources for other settings:
 #   https://github.com/yannbertrand/macos-defaults
 #   https://github.com/sapegin/dotfiles/blob/master/bin/macos-defaults
