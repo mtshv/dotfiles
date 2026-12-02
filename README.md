@@ -14,7 +14,7 @@ Based on [Dries Vints's dotfiles](https://github.com/driesvints/dotfiles).
 | `.p10k.zsh` | Powerlevel10k prompt |
 | `.macos` | macOS settings (Dock, Finder, keyboard, languages) |
 | `ssh/config` | SSH through the 1Password agent |
-| `.gitignore_global` | Files git ignores in every repo |
+| `git/config`, `git/ignore` | Git settings, and files git ignores in every repo |
 
 ## Set up a new Mac
 

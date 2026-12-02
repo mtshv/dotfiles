@@ -1,3 +1,7 @@
+# Global gitignore: applies to every repo on this Mac.
+# git/config points core.excludesfile here. Per-project rules go in that
+# project's own .gitignore.
+
 # macOS
 .DS_Store
 ._*

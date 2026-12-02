@@ -2,7 +2,7 @@
 	name = mtshv
 	email = i.mityushev@gmail.com
 [core]
-	excludesfile = ~/.dotfiles/.gitignore_global
+	excludesfile = ~/.dotfiles/git/ignore
 	editor = subl -w
 [init]
 	defaultBranch = main
