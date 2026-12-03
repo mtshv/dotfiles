@@ -1,2 +1,7 @@
+# Post-quantum key exchange only. macOS puts P-256 first by default
+# (/etc/ssh/crypto/apple.conf); this overrides it for GitHub.
+Host github.com
+	KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512
+
 Host *
 	IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
