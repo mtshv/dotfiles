@@ -25,3 +25,4 @@ function claude-personal {
     CLAUDE_CONFIG_DIR=$HOME/.claude-personal command claude "$@"
   fi
 }
+alias claudia='claude-personal'
