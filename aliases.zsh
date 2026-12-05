@@ -13,5 +13,15 @@ alias brewup='brew update && brew upgrade && brew cleanup'
 alias dotfiles='cd $DOTFILES'
 alias dev='cd $HOME/dev'
 
-# Claude Code: `claude` = work, `claude-personal` = personal
-alias claude-personal='CLAUDE_CONFIG_DIR=$HOME/.claude-personal claude'
+# Claude Code: `claude` = work (~/.claude), `claude-personal` = personal.
+# Started in ~, Claude Code reads ~/.claude/settings.json as project settings,
+# so the work model, hooks and plugins override the personal ones.
+# --setting-sources user makes it read only the personal settings there.
+# In any other folder, repo settings still apply as usual.
+function claude-personal {
+  if [[ $PWD == $HOME ]]; then
+    CLAUDE_CONFIG_DIR=$HOME/.claude-personal command claude --setting-sources user "$@"
+  else
+    CLAUDE_CONFIG_DIR=$HOME/.claude-personal command claude "$@"
+  fi
+}
