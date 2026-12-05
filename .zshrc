@@ -115,6 +115,20 @@ esac
 # pnpm end
 
 # ==============================================================================
+# OBSIDIAN LIBRARY
+# ==============================================================================
+# Weekly update of the docs in the Obsidian "library" vault (obsidian/library-sync.py).
+# It starts from the terminal because macOS lets background jobs create files in
+# iCloud Drive but not change them; the terminal app has that permission.
+# Skips at once (no Python started) if the last update was under 6.5 days ago.
+() {
+  local -a recent=( ~/.local/state/library-sync/last-success(N.mh-156) )
+  (( $#recent )) && return
+  nohup /usr/bin/python3 -I ~/.dotfiles/obsidian/library-sync.py \
+    </dev/null >>~/Library/Logs/library-sync.log 2>&1 &!
+}
+
+# ==============================================================================
 # LOCAL/PRIVATE OVERRIDES
 # ==============================================================================
 # Load machine-specific or sensitive overrides (API keys, work paths, etc.)
