@@ -63,6 +63,9 @@ for f in settings.json ccline/config.toml ccline/statusline.sh ccline/summaries.
   ln -sf "$HOME/.dotfiles/claude/$f" "$HOME/.claude-personal/$f"
 done
 
+# The status line runs ccline (CCometixLine), which isn't in Homebrew: get its latest release
+curl -fsSL https://github.com/Haleclipse/CCometixLine/releases/latest/download/ccline-macos-arm64.tar.gz | tar -xz -C "$HOME/.claude-personal/ccline"
+
 # Update Homebrew recipes
 brew update
 

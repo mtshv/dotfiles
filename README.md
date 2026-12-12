@@ -59,3 +59,4 @@ These can't be scripted:
 - **Change a macOS setting:** add it to `.macos` and run `bash ~/.dotfiles/.macos`. Re-running is safe, but it clears the Dock.
 - **Secrets and machine-only settings:** put them in `~/.zshrc.local`. It's loaded last and never committed.
 - **Claude Code settings:** `~/.claude-personal/settings.json` is a link to `claude/settings.json`, so changes made in Claude Code land here; commit them when they're worth keeping.
+- **Update ccline:** it shows `update` in the status line when a new version is out. Get it by running the `curl` line from `fresh.sh` again. Saving in ccline's own setup screen (`ccline -c`) replaces the `config.toml` link with a plain file: copy it over `claude/ccline/config.toml` and link it again.
