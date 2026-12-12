@@ -63,8 +63,8 @@ brew bundle --file ./Brewfile
 # Install Node (LTS) through fnm; the first install becomes the default
 fnm install --lts
 
-# Create a projects directory
-mkdir -p "$HOME/dev"
+# Create the projects folders: work repos in ~/dev/work, personal ones in ~/dev/personal
+mkdir -p "$HOME/dev/work" "$HOME/dev/personal"
 
 # Set macOS preferences last; Dock and Finder restart when it finishes
 source ./.macos
