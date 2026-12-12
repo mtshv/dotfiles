@@ -12,6 +12,12 @@ alias brewup='brew update && brew upgrade && brew cleanup'
 # Folders
 alias dotfiles='cd $DOTFILES'
 alias dev='cd $HOME/dev'
+alias work='cd $HOME/dev/work'
+alias personal='cd $HOME/dev/personal'
+
+# Named folders: ~work and ~personal work inside any path (cd ~work/<repo>),
+# and zsh shows ~/dev/work/<repo> as ~work/<repo>
+hash -d work=$HOME/dev/work personal=$HOME/dev/personal
 
 # Claude Code: `claude` = work (~/.claude), `claude-personal` = personal.
 # Started in ~, Claude Code reads ~/.claude/settings.json as project settings,
