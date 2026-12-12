@@ -66,5 +66,9 @@ fnm install --lts
 # Create the projects folders: work repos in ~/dev/work, personal ones in ~/dev/personal
 mkdir -p "$HOME/dev/work" "$HOME/dev/personal"
 
+# Show a </> symbol on ~/dev in Finder: the same setting Finder's Customize Folder
+# saves, with a symbol its picker doesn't offer. Undo with Customize Folder > Clear.
+xattr -w 'com.apple.icon.folder#S' '{"sym":"chevron.left.forwardslash.chevron.right"}' "$HOME/dev"
+
 # Set macOS preferences last; Dock and Finder restart when it finishes
 source ./.macos
