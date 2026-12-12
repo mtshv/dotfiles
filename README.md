@@ -15,6 +15,7 @@ Based on [Dries Vints's dotfiles](https://github.com/driesvints/dotfiles).
 | `.macos` | macOS settings (Dock, Finder, keyboard, languages) |
 | `ssh/config` | SSH through the 1Password agent |
 | `git/config`, `git/ignore` | Git settings, and files git ignores in every repo |
+| `claude/` | Claude Code settings for my personal profile (`claude-personal`), and its status line: [CCometixLine](https://github.com/Haleclipse/CCometixLine) with my layout and two small scripts |
 | `bin/` | My scripts, on the PATH. `consensus`: several AIs weigh in on a decision, then I decide |
 
 ## Set up a new Mac
@@ -57,3 +58,4 @@ These can't be scripted:
 - **Add an app:** add it to `Brewfile`, then run `brew bundle --file ~/.dotfiles/Brewfile`.
 - **Change a macOS setting:** add it to `.macos` and run `bash ~/.dotfiles/.macos`. Re-running is safe, but it clears the Dock.
 - **Secrets and machine-only settings:** put them in `~/.zshrc.local`. It's loaded last and never committed.
+- **Claude Code settings:** `~/.claude-personal/settings.json` is a link to `claude/settings.json`, so changes made in Claude Code land here; commit them when they're worth keeping.

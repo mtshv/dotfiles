@@ -1,0 +1,19 @@
+preset = "cometix"
+palette = "terminal"
+skin = "plain"
+glyphs = "nerd"
+separator = " | "
+
+[[line]]
+left = [
+  "model",
+  { metric = "dir", icon_color = "bright_yellow" },
+  "git",
+  { metric = "context", widget = "text", format = "{pct}%[ · {tokens} tokens]" },
+  { metric = "context.to_compact", widget = "text" },
+  { metric = "cmd", icon = "󰋚", options = { run = "$HOME/.claude-personal/ccline/summaries.sh", cache_s = 15, sample = "0 summaries" } },
+  "cache",
+  { metric = "quota.5h", widget = "text", format = "5h {pct}%[ · {reset}][ {arrow}]" },
+  { metric = "quota.7d", widget = "text", format = "week {pct}%[ · {reset}][ {arrow}]" },
+]
+right = ["update"]

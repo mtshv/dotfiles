@@ -54,6 +54,15 @@ if [ -f "$HOME/.gitconfig" ] && [ ! -L "$HOME/.gitconfig" ]; then
 fi
 ln -sf "$HOME/.dotfiles/git/config" "$HOME/.gitconfig"
 
+# Same for the personal Claude Code profile (claude-personal): settings and status line
+mkdir -p "$HOME/.claude-personal/ccline"
+for f in settings.json ccline/config.toml ccline/statusline.sh ccline/summaries.sh; do
+  if [ -f "$HOME/.claude-personal/$f" ] && [ ! -L "$HOME/.claude-personal/$f" ]; then
+    mv "$HOME/.claude-personal/$f" "$HOME/.claude-personal/$f.backup"
+  fi
+  ln -sf "$HOME/.dotfiles/claude/$f" "$HOME/.claude-personal/$f"
+done
+
 # Update Homebrew recipes
 brew update
 

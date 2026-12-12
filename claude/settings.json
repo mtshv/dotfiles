@@ -1,0 +1,21 @@
+{
+  "attribution": {
+    "commit": ""
+  },
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "$HOME/.claude-personal/ccline/statusline.sh",
+    "padding": 0
+  },
+  "enabledPlugins": {
+    "swift-lsp@claude-plugins-official": true
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "tui": "fullscreen",
+  "theme": "dark"
+}
