@@ -11,6 +11,7 @@ brew 'gh'            # GitHub CLI
 brew 'git'           # Distributed version control system
 brew 'mas'           # Mac App Store manager
 brew 'ripgrep'       # Better grep (faster, smarter)
+brew 'rsync'         # rsync 3 (macOS ships openrsync); used for drive copies
 brew 'tlrc'          # Rust client for tldr (simplified man pages)
 brew 'whisper-cpp'   # Local speech-to-text
 brew 'yt-dlp'        # Audio/video downloader
