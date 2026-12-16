@@ -34,6 +34,7 @@ cask '1password'
 cask '1password-cli'        # 'op' command for 1Password
 cask 'alfred'
 cask 'android-studio'
+cask 'anki'                 # Spaced repetition flashcards
 cask 'antigravity-cli'      # Antigravity CLI agent
 cask 'claude'               # AI assistant
 cask 'claude-code@latest'   # Claude Code CLI
