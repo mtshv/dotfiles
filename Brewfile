@@ -46,6 +46,7 @@ cask 'discord'
 cask 'fantastical'
 cask 'firefox'
 cask 'forklift'             # Dual-pane file manager and remote file client
+cask 'gcloud-cli'           # Google Cloud CLI ('gcloud')
 cask 'ghostty'              # Terminal emulator
 cask 'google-chrome'
 cask 'imageoptim'
