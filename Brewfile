@@ -56,6 +56,7 @@ cask 'thaw'                 # Menu bar manager
 cask 'pearcleaner'          # Open-source Mac app uninstaller
 cask 'postman'
 cask 'proxyman'             # Inspect network traffic
+cask 'pycharm'              # Python IDE (core features free)
 cask 'send-to-kindle'
 cask 'slack'
 cask 'spotify'
