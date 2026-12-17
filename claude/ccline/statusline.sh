@@ -17,4 +17,10 @@ win=$(jq -r '
 # numbers never mix; only the scripts and config.toml are shared.
 export CCLINE_HOME="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/ccline"
 [ -n "$win" ] && export CLAUDE_CODE_AUTO_COMPACT_WINDOW="$win"
+# Account emoji (💼 work, 🏠 personal) right before the model name. ccline shows
+# display_name as given and keys its model state by id, so this changes only the text.
+mark=$("$CCLINE_HOME/badge.sh" icon)
+marked=$(jq -c --arg m "$mark" '
+  if (.model.display_name | type) == "string" then .model.display_name = "\($m) \(.model.display_name)" else . end' <<<"$input" 2>/dev/null)
+[ -n "$mark" ] && [ -n "$marked" ] && input=$marked
 printf '%s' "$input" | exec "$CCLINE_HOME/ccline"

@@ -56,7 +56,7 @@ ln -sf "$HOME/.dotfiles/git/config" "$HOME/.gitconfig"
 
 # Same for the personal Claude Code profile (claude-personal): settings and status line
 mkdir -p "$HOME/.claude-personal/ccline"
-for f in settings.json ccline/config.toml ccline/statusline.sh ccline/summaries.sh; do
+for f in settings.json ccline/config.toml ccline/statusline.sh ccline/summaries.sh ccline/badge.sh; do
   if [ -f "$HOME/.claude-personal/$f" ] && [ ! -L "$HOME/.claude-personal/$f" ]; then
     mv "$HOME/.claude-personal/$f" "$HOME/.claude-personal/$f.backup"
   fi
@@ -70,7 +70,7 @@ curl -fsSL https://github.com/Haleclipse/CCometixLine/releases/latest/download/c
 # ccline folder, so its state and quota numbers stay apart from the personal ones.
 # Its settings.json isn't tracked: point its statusLine at ~/.claude/ccline/statusline.sh.
 mkdir -p "$HOME/.claude/ccline"
-for f in config.toml statusline.sh summaries.sh; do
+for f in config.toml statusline.sh summaries.sh badge.sh; do
   ln -sf "$HOME/.dotfiles/claude/ccline/$f" "$HOME/.claude/ccline/$f"
 done
 ln -sf "$HOME/.claude-personal/ccline/ccline" "$HOME/.claude/ccline/ccline"

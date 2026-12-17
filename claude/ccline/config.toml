@@ -6,7 +6,7 @@ separator = " | "
 
 [[line]]
 left = [
-  "model",
+  { metric = "model", icon = "" },
   { metric = "dir", icon_color = "bright_yellow" },
   "git",
   { metric = "context", widget = "text", format = "{pct}%[ · {tokens} tokens]" },
@@ -16,4 +16,8 @@ left = [
   { metric = "quota.5h", widget = "text", format = "5h {pct}%[ · {reset}][ {arrow}]" },
   { metric = "quota.7d", widget = "text", format = "week {pct}%[ · {reset}][ {arrow}]" },
 ]
-right = ["update"]
+right = [
+  "update",
+  { metric = "cmd", icon = "", color = "bright_red", options = { run = "$HOME/.dotfiles/claude/ccline/badge.sh work", cache_s = 60, sample = "🔴 WORK" } },
+  { metric = "cmd", icon = "", color = "green", options = { run = "$HOME/.dotfiles/claude/ccline/badge.sh personal", cache_s = 60, sample = "🟢 personal" } },
+]
