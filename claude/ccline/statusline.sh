@@ -12,6 +12,9 @@ win=$(jq -r '
         // (($w / 10000 | round) * 10000)
       | [., ($c.context_window_size // .)] | min | floor
     else empty end' <<<"$input" 2>/dev/null)
-export CCLINE_HOME="$HOME/.claude-personal/ccline"
+# Each account keeps its own ccline folder (binary links, state, quota ledger),
+# so the work (`claude`, ~/.claude) and personal (`claudia`, ~/.claude-personal)
+# numbers never mix; only the scripts and config.toml are shared.
+export CCLINE_HOME="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/ccline"
 [ -n "$win" ] && export CLAUDE_CODE_AUTO_COMPACT_WINDOW="$win"
 printf '%s' "$input" | exec "$CCLINE_HOME/ccline"

@@ -66,6 +66,15 @@ done
 # The status line runs ccline (CCometixLine), which isn't in Homebrew: get its latest release
 curl -fsSL https://github.com/Haleclipse/CCometixLine/releases/latest/download/ccline-macos-arm64.tar.gz | tar -xz -C "$HOME/.claude-personal/ccline"
 
+# The work profile (`claude`, ~/.claude) shares the same status line but keeps its own
+# ccline folder, so its state and quota numbers stay apart from the personal ones.
+# Its settings.json isn't tracked: point its statusLine at ~/.claude/ccline/statusline.sh.
+mkdir -p "$HOME/.claude/ccline"
+for f in config.toml statusline.sh summaries.sh; do
+  ln -sf "$HOME/.dotfiles/claude/ccline/$f" "$HOME/.claude/ccline/$f"
+done
+ln -sf "$HOME/.claude-personal/ccline/ccline" "$HOME/.claude/ccline/ccline"
+
 # Update Homebrew recipes
 brew update
 
