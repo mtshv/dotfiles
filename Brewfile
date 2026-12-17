@@ -42,6 +42,7 @@ cask 'cleanshot'            # Screenshots and screen recording
 cask 'codex'                # OpenAI Codex CLI
 cask 'cork'                 # GUI companion app for Homebrew
 cask 'daisydisk'
+cask 'datagrip'             # Database IDE (free for non-commercial use)
 cask 'devutils'             # Offline developer toolbox
 cask 'discord'
 cask 'fantastical'
